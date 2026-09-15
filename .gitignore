@@ -1,2 +1,25 @@
+# Proteus user state and backups
 *.workspace
 *.pdsbak
+
+# Keil uVision user-specific settings and backups
+*.uvopt
+*.bak
+
+# Keil build outputs and intermediate files
+*.axf
+*.crf
+*.d
+*.dep
+*.hex
+*.htm
+*.lnp
+*.lst
+*.map
+*.o
+*.plg
+*.tra
+*.__i
+
+# Local archives
+*.zip
